@@ -1,7 +1,0 @@
-{
-  "protocol": "nsdeploy-agent-mcp/v1",
-  "network": "station_desk",
-  "front_man": "station_scout",
-  "available": false,
-  "reason": "Static site actions only."
-}
