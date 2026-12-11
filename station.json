@@ -1,0 +1,11 @@
+{
+  "label": "Maple Yard",
+  "region": "Illustrative Midwest station",
+  "sample": true,
+  "updated": "2026-12-11",
+  "shifts": [
+    {"shift":"AM","routeMiles":{"p25":28,"p50":42,"p75":58},"overrunMinutes":12,"reportCount":0},
+    {"shift":"PM","routeMiles":{"p25":34,"p50":49,"p75":65},"overrunMinutes":18,"reportCount":0}
+  ],
+  "tips": [{"date":"2026-12-11","text":"Sample only: check your route and parking instructions before leaving."}]
+}
